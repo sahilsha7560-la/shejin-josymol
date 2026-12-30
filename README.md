@@ -36,7 +36,7 @@ Keep the same file names. Use portrait 9:16 (720 × 1280), H.264 MP4, ideally un
 3. **Opening video (optional):** replace `assets/opening.mp4` and `opening-poster.jpg` the same way. End on a calm, light frame, because dark gold names appear over the middle of it.
 
 ## Replace the photographs
-1. Save the new photo over the matching file in `assets/gallery/` (`shejin-josymol-01.jpg` to `04.jpg`). Portrait 4:5 works best (photo 02 is 2:3).
+1. Save the new photo over the matching file in `assets/gallery/` (`shejin-josymol-01.jpg` to `04.jpg`). Portrait 4:5 works best.
 2. Save an 800-pixel-wide copy with `-800` in the name, such as `shejin-josymol-01-800.jpg`.
 3. If the new photo has a different shape, update its `width` and `height` in `index.html`.
 4. To show fewer photos, lower `galleryCount` in `script.js`.
