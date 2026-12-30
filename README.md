@@ -14,7 +14,7 @@ The link and preview tags use `https://shejin-josymol.vercel.app/`. If your fina
 |---|---|
 | `assets/opening.mp4`, `opening-poster.jpg` | Opening doors video and its first frame (from the original design) |
 | `assets/dance.mp4`, `dance-poster.jpg` | Looping dancing couple on the Tuscan terrace, and its still image (from the original design) |
-| `assets/gallery/shejin-josymol-01…03.jpg` (+ `-800`) | **Temporary:** the illustration. Only photo 01 is shown for now |
+| `assets/gallery/shejin-josymol-01…04.jpg` (+ `-800`) | The couple's photographs |
 | `assets/og-image.jpg` | WhatsApp / social preview, 1200 × 630 |
 | `assets/monogram.svg`, `monogram-gold.svg` | SJ monogram traced from the invitation card |
 | `assets/favicon.svg`, `favicon.png`, `apple-touch-icon.png` | Browser and home-screen icons |
@@ -25,7 +25,7 @@ The link and preview tags use `https://shejin-josymol.vercel.app/`. If your fina
 ## Settings (top of `script.js`)
 - `betrothalMapUrl`, `ceremonyMapUrl`, `receptionMapUrl` — currently Google Maps searches by venue name. Paste exact share links when you have them.
 - `weddingDate` — `2027-01-26T11:30:00+05:30` (India time). "Just Married!" appears from this moment.
-- `galleryCount` — how many gallery photos to show (1 to 3).
+- `galleryCount` — how many gallery photos to show (1 to 4).
 
 ## Replace the videos (no code changes)
 Keep the same file names. Use portrait 9:16 (720 × 1280), H.264 MP4, ideally under 3 MB.
@@ -36,14 +36,11 @@ Keep the same file names. Use portrait 9:16 (720 × 1280), H.264 MP4, ideally un
 3. **Opening video (optional):** replace `assets/opening.mp4` and `opening-poster.jpg` the same way. End on a calm, light frame, because dark gold names appear over the middle of it.
 
 ## Replace the photographs
-1. Prepare three landscape photos at **1280 × 855**, with faces near the centre (the layout trims the edges slightly).
-2. Save them as `shejin-josymol-01.jpg`, `-02.jpg`, `-03.jpg` in `assets/gallery/`.
-3. Save 800 × 534 copies as `shejin-josymol-01-800.jpg`, `-02-800.jpg`, `-03-800.jpg`.
-4. In `script.js`, set `galleryCount: 3`.
-
-With only two photos, replace 01 and 02 and set `galleryCount: 2`.
+1. Save the new photo over the matching file in `assets/gallery/` (`shejin-josymol-01.jpg` to `04.jpg`). Portrait 4:5 works best (photo 02 is 2:3).
+2. Save an 800-pixel-wide copy with `-800` in the name, such as `shejin-josymol-01-800.jpg`.
+3. If the new photo has a different shape, update its `width` and `height` in `index.html`.
+4. To show fewer photos, lower `galleryCount` in `script.js`.
 
 ## Still needed from the family
-- [ ] 2 to 3 real photographs of Shejin and Josymol
 - [ ] Exact Google Maps links for St. James Church, Infant Jesus Parish Church and TSC Hall
 

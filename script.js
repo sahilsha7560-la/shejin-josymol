@@ -14,8 +14,8 @@ const CONFIG = {
   ceremonyMapUrl: 'https://www.google.com/maps/search/?api=1&query=Infant+Jesus+Parish+Church%2C+Thalore%2C+Thrissur',
   receptionMapUrl: 'https://www.google.com/maps/search/?api=1&query=TSC+Hall%2C+Thalore%2C+Thrissur',
 
-  // How many gallery photos to show (1 to 3). Set to 3 once real photos are in assets/gallery/.
-  galleryCount: 1
+  // How many gallery photos to show (1 to 4).
+  galleryCount: 4
 };
 
 document.addEventListener('DOMContentLoaded', () => {
