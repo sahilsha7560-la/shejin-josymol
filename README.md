@@ -15,7 +15,7 @@ The link and preview tags use `https://shejin-josymol.vercel.app/`. If your fina
 | `assets/opening.mp4`, `opening-poster.jpg` | Opening doors video and its first frame (from the original design) |
 | `assets/dance.mp4`, `dance-poster.jpg` | Looping dancing couple on the Tuscan terrace, and its still image (from the original design) |
 | `assets/gallery/shejin-josymol-01…04.jpg` (+ `-800`) | The couple's photographs |
-| `assets/og-image.jpg` | WhatsApp / social preview, 1200 × 630 |
+| `assets/og-image.jpg` | WhatsApp / social preview, 1200 × 630. If you replace it, raise the number in `og-image.jpg?v=2` in `index.html` so apps fetch the new one |
 | `assets/monogram.svg`, `monogram-gold.svg` | SJ monogram traced from the invitation card |
 | `assets/favicon.svg`, `favicon.png`, `apple-touch-icon.png` | Browser and home-screen icons |
 | `assets/song.mp3` | Background music (from the original design) |
